@@ -1,0 +1,26 @@
+{
+  "name": "codeact-rajatverma-p",
+  "owner": {
+    "name": "Rajat Verma",
+    "email": "rajat.verma@intel.com"
+  },
+  "metadata": {
+    "description": "Sandboxed Python execution for Claude Code — collapses multi-step tool chains into one turn",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "codeact",
+      "description": "Collapse multi-step tool chains into one sandboxed Python run. Hyperlight + Monty backends.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/codeact-install",
+        "./skills/codeact-install-hyperlight",
+        "./skills/codeact-install-monty",
+        "./skills/hyperlight-codeact",
+        "./skills/monty-codeact"
+      ]
+    }
+  ]
+}
